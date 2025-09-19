@@ -1,0 +1,16 @@
+#!/bin/bash
+clear
+echo ":mobile_phone: PHONE HUNT - CLI DETECTIVE GAME :mobile_phone:"
+echo "=================================="
+echo "Your phone is missing! Time to search your apartment."
+echo ""
+echo "Available commands:"
+echo " ls -la Look around current room"
+echo " cd [room] Enter a room"
+echo " cat [file] Examine objects"
+echo " find . -name '*phone*' Search for phone"
+echo " git add -A && git commit -m 'message' Log your search"
+echo ""
+echo "Starting location: apartment/"
+echo "Type 'cd apartment' to begin!"
+echo ""

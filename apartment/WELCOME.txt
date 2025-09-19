@@ -1,0 +1,8 @@
+Welcome to your apartment! You woke up this morning and your phone is missing! You remember having it last night... Start your search by exploring each room:
+- Use ls -la to see what’s in each room
+- Use cat [filename] to examine objects
+- Some files might contain clues!
+Hint: Check the .clues directory in each room for hidden information!
+
+Current energy: ████████░░ 8/10
+Calls remaining: 3 (use ‘echo “Calling phone...” >> search_log.txt’)

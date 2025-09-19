@@ -1,0 +1,7 @@
+:magnifying_glass: SEARCHING NEAR THE LAPTOP...
+You move your laptop slightly and...
+:mobile_phone: FOUND IT! :mobile_phone:
+Your phone was hiding under some papers next to your laptop! It must have slipped under there during breakfast when you were multitasking between emails and eating.
+Battery: 23% - Still alive!
+:tada: CONGRATULATIONS! :tada:
+You found your phone! Check your git log to see your detective journey: git log --oneline
